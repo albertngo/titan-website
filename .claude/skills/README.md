@@ -50,8 +50,8 @@ README says MIT, but the repo ships no LICENSE file, so none sits beside it here
 | `mobile-app-ui-design` | Designing a phone-first screen, flow or component: thumb-zone actions, 8-point spacing, 60/30/10 colour, empty/loading/error/success states, and industry conventions (`references/industry-conventions.md`). |
 
 Use it alongside `design-taste-frontend` or `redesign-existing-projects`, not instead of them.
-Where it disagrees with those or with `unslop` (it suggests emojis on options, glows and
-`backdrop-blur`), the stricter rule wins. Left out on purpose: upstream's `README.md` and
+Where it disagrees with those (it suggests emojis on options, glows and `backdrop-blur`),
+the stricter rule wins. Left out on purpose: upstream's `README.md` and
 `INDEX.md`, which only describe the repo.
 
 To update: clone upstream, copy `SKILL.md` and `references/industry-conventions.md` over
