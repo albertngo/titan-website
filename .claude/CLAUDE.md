@@ -18,3 +18,11 @@ the vault's `CONVENTIONS.md`, section **Hands-free decisions**. This is a pointe
 - Don't commit or push. The Stop and SessionEnd hooks run `.claude/hooks/vault-sync.sh`, which
   commits and pushes `/tmp/vault` to `main-vault`. Errors are in `/tmp/vault-sync.log`.
 - Name each new decision note in your reply in one line.
+
+## Titan Ledger: every build says what it puts there
+
+Albert, 2026-12-12: "yes add the rule, start with the quote app". A build here that writes to an app, or
+makes or carries out a decision, either adds its Titan Ledger event types, or its plan says why not, and
+Albert is asked either way. Prefer a daily read of the app's own history over a live write. The rule's full
+text is titan-agents `contracts/ledger-schema.md` § Every new writer; vault
+`05_decisions/2026-12-12-ledger-rule-every-build`. `/wrap-up` checks it.
